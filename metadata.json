@@ -1,0 +1,6 @@
+{
+  "name": "Outreach Campaign Manager",
+  "description": "A highly polished, responsive outreach campaign platform featuring multi-step campaign builder, CSV mapping, advanced workflows, and real-time analytics dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

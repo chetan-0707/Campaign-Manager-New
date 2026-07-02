@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --campaign-blue: #4f6ef7;
+  --campaign-blue-hover: #3d5be3;
+  --brand-50: #eef2ff;
+  --brand-100: #e0e7ff;
+  --brand-200: #c7d2fe;
+  --brand-500: #4f46e5;
+  --brand-600: #4338ca;
+  --brand-700: #3730a3;
+}
+
+.theme-sunset {
+  --campaign-blue: #f97316;
+  --campaign-blue-hover: #ea580c;
+  --brand-50: #fff7ed;
+  --brand-100: #ffedd5;
+  --brand-200: #fed7aa;
+  --brand-500: #f97316;
+  --brand-600: #ea580c;
+  --brand-700: #c2410c;
+}
+
+.theme-ocean {
+  --campaign-blue: #0ea5e9;
+  --campaign-blue-hover: #0284c7;
+  --brand-50: #f0f9ff;
+  --brand-100: #e0f2fe;
+  --brand-200: #bae6fd;
+  --brand-500: #0ea5e9;
+  --brand-600: #0284c7;
+  --brand-700: #0369a1;
+}
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-brand-500: var(--brand-500);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-campaign-blue: var(--campaign-blue);
+  --color-campaign-blue-hover: var(--campaign-blue-hover);
+}
+
+@layer base {
+  body {
+    @apply antialiased text-slate-800 bg-slate-50 font-sans transition-colors duration-200;
+  }
+}
+
+/* Sunset Theme Custom Overrides */
+.theme-sunset,
+.theme-sunset body {
+  background-color: #fdf6ed !important;
+}
+.theme-sunset .bg-white {
+  background-color: #fcfcf9 !important;
+}
+.theme-sunset .bg-slate-50 {
+  background-color: #f6efe6 !important;
+}
+.theme-sunset .bg-slate-100 {
+  background-color: #f0e6da !important;
+}
+.theme-sunset .border-slate-100,
+.theme-sunset .border-slate-200,
+.theme-sunset .border-r {
+  border-color: #eadfcb !important;
+}
+.theme-sunset .text-slate-800,
+.theme-sunset .text-slate-900 {
+  color: #4c1d0f !important;
+}
+.theme-sunset .text-slate-400,
+.theme-sunset .text-slate-500 {
+  color: #9a6d5c !important;
+}
+
+/* Ocean Breeze Custom Overrides */
+.theme-ocean,
+.theme-ocean body {
+  background-color: #010409 !important;
+}
+.theme-ocean .bg-slate-900 {
+  background-color: #0d1117 !important;
+}
+.theme-ocean .bg-slate-950 {
+  background-color: #010409 !important;
+}
+.theme-ocean .border-slate-800 {
+  border-color: #21262d !important;
+}
+.theme-ocean .text-slate-100,
+.theme-ocean .text-slate-200 {
+  color: #e6edf3 !important;
+}
+.theme-ocean .text-slate-400,
+.theme-ocean .text-slate-500 {
+  color: #8b949e !important;
+}
+
+/* Custom scrollbar for better visual polish */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
